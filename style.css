@@ -1,0 +1,52 @@
+body {
+  background-color: black; /* fundo preto */
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+#Count {
+  font-size: 50px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: white; /* inicial como zero */
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+#decrement {
+  background-color: red;
+  color: white;
+}
+
+#reset {
+  background-color: orange;
+  color: white;
+}
+
+#increment {
+  background-color: green;
+  color: white;
+}
